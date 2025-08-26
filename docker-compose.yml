@@ -1,0 +1,6 @@
+services:
+  sms-consumer:
+    build: .
+    container_name: sms-consumer
+    env_file: .env
+    restart: always
